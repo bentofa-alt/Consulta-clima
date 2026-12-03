@@ -77,7 +77,7 @@ m = folium.Map(location=[-15.0, -55.0], zoom_start=4, control_scale=True)
 
 # Ferramenta de desenho
 draw = Draw(
-    export=True,
+    export=False,
     draw_options={
         "polyline": False,
         "circle": True,
